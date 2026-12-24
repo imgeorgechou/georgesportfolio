@@ -1,0 +1,25 @@
+.art { position: relative; overflow: hidden; container-type: size; width: 100%; height: 100%; }
+.art img { position: absolute; max-width: none; }
+.art-cover { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 78%; }
+.art-cover--george { object-position: 50% 30%; }
+
+.art--feeleat { background: #7858d0; }
+.art-capsule { position: absolute; width: 92cqmin; height: 92cqmin; left: 50%; top: 58%; translate: -50% -50%; rotate: -14deg; border-radius: 50%; background: linear-gradient(#ffe08a 50%, #c8b8f0 50%); }
+.art-phone { height: 104cqmin; width: auto; top: 50%; left: 50%; }
+.art-phone--front { translate: -34% -44%; rotate: 5deg; }
+.art-phone--back { translate: -84% -52%; rotate: -8deg; }
+
+.art--echoes { background: #2a0f0b; }
+.art-echo-phone { height: 88cqmin; width: auto; left: 50%; top: 52%; translate: -50% -50%; }
+
+.art--kiln { background: #d6ecdf; }
+.art-sun { position: absolute; width: 70cqmin; height: 70cqmin; left: 50%; top: 44%; translate: -20% -62%; border-radius: 50%; background: #e06028; }
+.art-jar { height: 80cqmin; width: auto; left: 50%; bottom: 7cqmin; translate: -50% 0; }
+
+.art--bias { background: #a8d0e8; }
+.art-grass { position: absolute; inset: auto 0 0; height: 20%; background: #2e9a4a; border-top: 3px solid #151515; }
+.art-bin { height: 66cqmin; width: auto; left: 50%; bottom: 3cqmin; translate: -30% 0; }
+.art-note { height: 48cqmin; width: auto; left: 50%; top: 5cqmin; translate: -96% 0; }
+.art-ball { height: 22cqmin; width: auto; left: 50%; top: 9cqmin; translate: 60% 0; }
+
+.art--cathay { background: #d5d9de; }

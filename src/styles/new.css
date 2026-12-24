@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { position: relative; scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: #111214; -webkit-font-smoothing: antialiased; line-break: strict; }
+h1, h2, h3, p, dd, span { text-wrap: pretty; }
+/* 用 <wbr> 或 inline-block 決定中文標題在哪裡換行 */
+.nb { display: inline-block; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
+}

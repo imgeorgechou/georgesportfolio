@@ -1,0 +1,75 @@
+/* A 掛起來的作品：白底、紅繩、IBM Plex Sans TC */
+.home-a { --rope: #e0242c; --cw: clamp(172px, 16vw, 232px); font-family: 'IBM Plex Sans TC', sans-serif; background: #fff; }
+.a-latin { font-family: 'Bricolage Grotesque Variable', sans-serif; }
+.home-a :focus-visible { outline: 3px solid var(--rope); outline-offset: 3px; border-radius: 4px; }
+.a-link { padding: 8px 0; text-decoration: underline transparent; text-underline-offset: 6px; text-decoration-thickness: 2px; transition: text-decoration-color 0.2s; }
+.a-link:hover { text-decoration-color: var(--rope); }
+
+/* 繩子和卡片 */
+.a-rope-scene { position: relative; height: 590px; margin-top: 18px; }
+.a-rope { position: absolute; inset: 0 0 auto; width: 100%; height: 170px; overflow: visible; }
+.a-rope path, .a-trail path { fill: none; stroke: var(--rope); stroke-width: 5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.a-hang { position: absolute; left: var(--x); top: var(--y); width: var(--cw); margin-left: calc(var(--cw) / -2); transform-origin: 50% 0; }
+.a-hang.is-open, .a-hang:hover, .a-hang:focus-within { z-index: 5; }
+.a-strap { display: block; width: 3px; height: var(--strap); margin: 0 auto; background: var(--rope); }
+.a-clip { position: relative; z-index: 2; display: block; width: 26px; height: 22px; margin: -2px auto -12px; border-radius: 5px 5px 8px 8px; background: linear-gradient(90deg, #8f969e, #f4f6f8 40%, #a2a9b1 75%, #767d85); }
+.a-flip { position: relative; height: 398px; perspective: 1200px; transform-origin: 50% 0; transition: scale 0.35s cubic-bezier(0.2, 0, 0, 1); }
+.is-open .a-flip { scale: 1.1; }
+.a-face { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 30px 12px 14px; border-radius: 18px; text-align: left; backface-visibility: hidden; transition: transform 0.55s cubic-bezier(0.3, 0, 0.1, 1); box-shadow: 0 18px 36px -18px rgb(20 30 45 / 0.38), 0 0 0 1px rgb(20 30 45 / 0.07); }
+.a-front { background: #fff; }
+.a-back { transform: rotateY(-180deg); padding: 32px 18px 16px; background: linear-gradient(125deg, #ffd9e2, #fff2c9 28%, #d5f6e3 52%, #cfe6ff 76%, #f3dcff); }
+.is-open .a-front { transform: rotateY(180deg); }
+.is-open .a-back { transform: rotateY(0); }
+.a-slot { position: absolute; top: 10px; left: 50%; width: 44px; height: 9px; margin-left: -22px; border-radius: 5px; background: #dfe4e9; box-shadow: inset 0 1px 2px rgb(20 30 45 / 0.35); }
+.a-photo { display: block; flex: 1; min-height: 0; border-radius: 9px; overflow: hidden; }
+.a-front-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 1px solid #e3e7ec; font-size: 14px; font-weight: 600; }
+.a-front-foot svg { transition: transform 0.4s cubic-bezier(0.2, 0, 0, 1); }
+.a-front:hover .a-front-foot svg { transform: rotate(180deg); }
+.a-close { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; }
+.a-close:hover { background: rgb(255 255 255 / 0.7); }
+.a-facts { flex: 1; margin-top: 8px; font-size: 14px; line-height: 1.55; }
+.a-facts dt { margin-top: 8px; font-weight: 600; color: #a3141b; }
+.a-more { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; padding: 0 14px; border-radius: 8px; background: #111214; color: #fff; font-size: 14px; font-weight: 600; transition: background-color 0.2s; }
+.a-more:hover { background: var(--rope); }
+.a-more svg { transition: transform 0.2s; }
+.a-more:hover svg { transform: translateX(4px); }
+
+/* 往下放的繩子和大照片 */
+.a-gallery { padding: 130px 0 60px; }
+.a-trail { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+.a-row { display: grid; grid-template-columns: 1.18fr 1fr; gap: 72px; align-items: center; margin-bottom: 170px; }
+.a-row--flip { grid-template-columns: 1fr 1.18fr; }
+.a-row--flip .a-print-slot { order: 2; }
+.a-print { position: relative; transform-origin: 50% 0; }
+.a-print .a-clip { position: absolute; top: -10px; left: 50%; width: 38px; height: 30px; margin: 0 0 0 -19px; }
+.a-print-img { height: clamp(300px, 33vw, 440px); padding: 12px; border-radius: 14px; background: #fff; box-shadow: 0 30px 50px -28px rgb(20 30 45 / 0.45), 0 0 0 1px rgb(20 30 45 / 0.08); }
+.a-print-img > * { width: 100%; height: 100%; border-radius: 6px; object-fit: cover; }
+.a-row-facts { margin: 24px 0 26px; display: grid; grid-template-columns: 5em 1fr; row-gap: 14px; line-height: 1.8; }
+.a-row-facts dt { color: #5a5f67; }
+.a-more--lg { min-height: 46px; padding: 0 18px; font-size: 16px; }
+
+/* 其他作品：行李吊牌 */
+.a-tag { position: relative; flex: 1 1 300px; padding: 22px 22px 20px 58px; border-radius: 34px 10px 10px 34px; background: #eef2f6; }
+.a-tag::before { content: ''; position: absolute; left: 22px; top: 50%; width: 16px; height: 16px; margin-top: -8px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px var(--rope); }
+.a-polaroid { align-self: start; padding: 12px 12px 14px; background: #fff; border-radius: 8px; rotate: -2deg; box-shadow: 0 24px 40px -24px rgb(20 30 45 / 0.4); }
+.a-polaroid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 100%; border-radius: 4px; }
+.a-mail { display: inline-block; margin-top: 18px; font-size: clamp(28px, 6vw, 76px); font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; text-decoration: underline; text-decoration-color: var(--rope); text-decoration-thickness: 5px; text-underline-offset: 0.16em; }
+.a-mail:hover { color: var(--rope); }
+
+@media (max-width: 1023px) {
+  /* 手機和平板：卡片改成左右滑 */
+  .a-rope-scene { height: auto; margin-top: 26px; }
+  .a-rope { height: 34px; }
+  .a-cards { display: flex; gap: 18px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; padding: 12px 20px 70px; scrollbar-width: none; }
+  .a-cards::-webkit-scrollbar { display: none; }
+  .a-hang { position: relative; left: auto; top: auto; flex: 0 0 258px; width: 258px; margin: 0; scroll-snap-align: center; }
+  .a-flip { height: 410px; }
+  .is-open .a-flip { scale: 1.02; }
+  .a-gallery { padding: 40px 0 10px; }
+  .a-trail { display: none; }
+  .a-row, .a-row--flip { grid-template-columns: 1fr; gap: 28px; margin-bottom: 84px; }
+  .a-row--flip .a-print-slot { order: 0; }
+  .a-print-slot { position: relative; padding-top: 14px; }
+  .a-print-slot::before { content: ''; position: absolute; top: 14px; left: -20px; right: -20px; height: 4px; background: var(--rope); }
+  .a-print-img { height: 74vw; max-height: 460px; padding: 9px; }
+}

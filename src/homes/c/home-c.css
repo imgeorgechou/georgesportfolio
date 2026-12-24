@@ -1,0 +1,93 @@
+/* C 圓角拼貼：天空藍到嫩綠的底、深綠字、Chiron GoRound TC 圓體 */
+.home-c { --ink: #0d3327; --lime: #c9f26b; --sky: #bfe0f6; font-family: 'Chiron GoRound TC Variable', sans-serif; color: var(--ink); background: #fff; }
+.home-c :focus-visible { outline: 3px solid #1d7a5a; outline-offset: 3px; border-radius: 8px; }
+.c-wrap { max-width: 1400px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+.c-link { padding: 6px 0; border-bottom: 3px solid transparent; transition: border-color 0.2s; }
+.c-link:hover { border-color: var(--lime); }
+.c-title { font-size: clamp(30px, 4.2vw, 58px); font-weight: 800; line-height: 1.2; }
+
+/* 首屏 */
+.c-hero { display: grid; grid-template-columns: 1.02fr 1fr; gap: 0; height: min(100vh, 900px); min-height: 700px; padding: 18px; }
+.c-hero { position: relative; isolation: isolate; }
+.c-hero::before { content: ''; position: absolute; z-index: -1; inset: 18px; border-radius: 40px; background: var(--sky); }
+.c-photo { position: relative; border-radius: 40px; overflow: hidden; background: var(--sky); margin-right: -48px; }
+.c-photo > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.c-intro { position: relative; display: flex; flex-direction: column; justify-content: space-between; margin: 18px 18px 18px 0; padding: 30px 40px 40px; border-radius: 32px; background: #fff; box-shadow: 0 30px 60px -40px rgb(13 51 39 / 0.5); }
+.c-headline { font-size: clamp(34px, 3.75vw, 62px); font-weight: 700; line-height: 1.42; }
+.c-pill { display: inline-block; margin: 0 0.08em; padding: 0 0.32em; border: 2.5px solid var(--ink); border-radius: 999px; line-height: 1.22; }
+.c-pill--fill { background: var(--lime); }
+.c-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 700; transition: background-color 0.2s, color 0.2s; }
+.c-btn:hover { background: var(--lime); color: var(--ink); }
+.c-btn--line { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+
+/* 聊天泡泡：靠近臉的地方留空 */
+.c-bubble { position: absolute; max-width: 270px; padding: 12px 18px 12px; border-radius: 22px 22px 22px 5px; background: #fff; box-shadow: 0 16px 30px -18px rgb(13 51 39 / 0.6); transform-origin: 0 100%; }
+.c-bubble--1 { left: 32px; top: 44px; }
+.c-bubble--2 { right: 84px; top: 150px; border-radius: 22px 22px 5px 22px; background: #e6f9c0; transform-origin: 100% 100%; }
+.c-bubble--3 { left: 32px; top: 300px; max-width: 220px; }
+
+/* 疊起來的專案卡 */
+.c-stack { margin-top: 44px; }
+.c-card { position: sticky; top: calc(72px + var(--i) * 16px); display: grid; grid-template-columns: 1fr 1.06fr; height: min(74vh, 620px); min-height: 540px; margin-bottom: 40px; border-radius: 40px; overflow: hidden; transform-origin: 50% 0; box-shadow: 0 -14px 40px -24px rgb(13 51 39 / 0.45); }
+.c-card--feeleat { background: linear-gradient(120deg, #efe9ff, #cdbdf5); }
+.c-card--echoes { background: linear-gradient(120deg, #7a2119, #b8402a); }
+.c-card--echoes .c-card-text { color: #fff; }
+.c-card--echoes .c-btn { background: #fff; color: #14171a; }
+.c-card--kiln { background: linear-gradient(120deg, #e4f5d9, #a5d5c4); }
+.c-card--bias { background: linear-gradient(120deg, #d3e9f5, #a8d0e8); }
+.c-card--cathay { background: linear-gradient(120deg, #f0f2f5, #cfd6de); }
+.c-card-text { display: flex; flex-direction: column; align-items: flex-start; padding: 44px 20px 40px 48px; color: #14171a; }
+.c-facts { display: grid; grid-template-columns: 4.2em 1fr; gap: 16px 0; margin: 28px 0 auto; font-size: clamp(16px, 1.25vw, 18px); line-height: 1.75; }
+.c-facts dt { font-weight: 800; }
+.c-btn--card { background: #14171a; margin-top: 20px; }
+.c-blob { margin: 26px 30px 26px 14px; }
+.c-blob > * { width: 100%; height: 100%; object-fit: cover; }
+
+/* 其他作品拼貼 */
+.c-collage { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 250px; gap: 18px; margin-top: 40px; }
+.c-tile { position: relative; display: flex; flex-direction: column; border-radius: 28px; overflow: hidden; background: #e9f4fb; }
+.c-tile img { flex: 1; min-height: 0; width: 100%; object-fit: cover; object-position: top; }
+.c-tile-text { padding: 16px 22px 18px; }
+.c-tile--pba { grid-column: span 5; background: var(--lime); justify-content: flex-end; }
+.c-tile--pba .c-tile-text { padding: 26px 28px; }
+.c-tile--pba h3 { font-size: 28px; line-height: 1.3; }
+.c-tile--hakka { grid-column: span 4; grid-row: span 2; }
+.c-tile--hakka img { object-position: 50% 82%; }
+.c-tile--fuji { grid-column: span 3; }
+.c-tile--salama { grid-column: 10 / 13; grid-row: 2; }
+.c-tile--3c { grid-column: 1 / 6; grid-row: 2; }
+
+/* 關於我：對話 */
+.c-about { margin: 0 18px; padding: 80px max(20px, calc((100% - 1000px) / 2)); border-radius: 40px; background: linear-gradient(150deg, var(--sky), #dcf5c4); }
+.c-chat { display: grid; gap: 16px; margin-top: 36px; }
+.c-say { justify-self: start; min-width: min(420px, 82%); padding: 18px 26px 20px; border-radius: 28px 28px 28px 6px; background: #fff; }
+.c-say--right { justify-self: end; border-radius: 28px 28px 6px 28px; background: var(--ink); color: #fff; }
+.c-mail { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; padding: 26px 30px 26px 40px; border-radius: 999px; background: var(--lime); font-size: clamp(20px, 4.6vw, 64px); font-weight: 700; transition: background-color 0.2s; }
+.c-mail:hover { background: var(--sky); }
+.c-round { display: grid; place-items: center; flex: none; width: 1.35em; height: 1.35em; border-radius: 50%; background: var(--ink); color: #fff; }
+.c-round svg { width: 0.62em; height: 0.62em; }
+
+@media (max-width: 1023px) {
+  .c-hero { display: flex; flex-direction: column; height: auto; min-height: 0; padding: 10px; }
+  .c-photo { height: 124vw; max-height: 760px; margin: 0; border-radius: 30px; }
+  .c-intro { margin: -34px 0 0; padding: 22px 20px 26px; border-radius: 28px; gap: 28px; }
+  .c-headline { font-size: min(8.2vw, 54px); }
+  .c-bubble { max-width: 62%; padding: 9px 14px; }
+  .c-bubble--1 { left: 14px; top: 16px; }
+  .c-bubble--2 { display: none; }
+  .c-bubble--3 { left: auto; right: 14px; top: 92px; border-radius: 22px 22px 5px 22px; background: #e6f9c0; }
+  .c-card { display: flex; flex-direction: column; height: auto; min-height: 0; top: calc(12px + var(--i) * 10px); margin-bottom: 28px; border-radius: 30px; }
+  .c-blob { order: -1; flex: none; height: 58vw; max-height: 380px; margin: 14px 14px 0; }
+  .c-card-text { padding: 18px 20px 24px; }
+  .c-facts { grid-template-columns: 1fr; gap: 0; margin-top: 12px; font-size: 15px; line-height: 1.7; }
+  .c-facts dd + dt { margin-top: 8px; }
+  .c-collage { grid-template-columns: 1fr; grid-auto-rows: auto; gap: 14px; }
+  .c-tile { grid-column: auto !important; grid-row: auto !important; }
+  .c-tile img { flex: none; height: 210px; }
+  .c-tile--hakka img { object-position: 50% 52%; }
+  .c-hero::before { inset: 10px; border-radius: 30px; }
+  .c-about { margin: 0 10px; border-radius: 30px; padding: 56px 18px; }
+  .c-mail { padding: 14px 14px 14px 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) { .c-card { position: relative; top: 0; } }
