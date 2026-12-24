@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560"><defs><filter id="paper" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1200" height="900"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11" result="n"></feTurbulence><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.55 -0.18" result="a"></feColorMatrix><feComposite in="a" in2="SourceGraphic" operator="in" result="t"></feComposite><feMerge><feMergeNode in="SourceGraphic"></feMergeNode><feMergeNode in="t"></feMergeNode></feMerge></filter><clipPath id="scr"><rect x="390" y="470" width="500" height="360" rx="20"></rect></clipPath></defs><g transform="translate(-320 -340) rotate(5 640 650)">
+<rect x="380" y="460" width="540" height="400" rx="36" fill="#151515"></rect>
+<rect x="370" y="450" width="540" height="400" rx="36" fill="#151515"></rect>
+<rect x="390" y="470" width="500" height="360" rx="20" fill="#F3EBDD"></rect>
+<g clip-path="url(#scr)">
+<path d="M 470 832 C 470 742 540 704 640 704 C 740 704 802 742 812 832 Z" fill="#E2552C" filter="url(#paper)"></path>
+<path d="M 640 708 L 640 832" stroke="#B8401F" stroke-width="3"></path>
+<circle cx="648" cy="742" r="6" fill="#F2C230"></circle><circle cx="648" cy="774" r="6" fill="#F2C230"></circle><circle cx="648" cy="806" r="6" fill="#F2C230"></circle>
+<ellipse cx="640" cy="622" rx="70" ry="80" fill="#F5B3A3" filter="url(#paper)"></ellipse>
+<path d="M 568 628 Q 562 540 640 536 Q 718 540 712 624 Q 700 584 650 582 Q 606 584 590 606 Q 578 616 568 628 Z" fill="#3B3B3B" filter="url(#paper)"></path>
+<path d="M 612 600 L 627 597 M 653 597 L 668 600" stroke="#3B3B3B" stroke-width="4" stroke-linecap="round"></path>
+<circle cx="620" cy="616" r="4" fill="#3B3B3B"></circle><circle cx="660" cy="616" r="4" fill="#3B3B3B"></circle>
+<path d="M 624 650 Q 640 668 656 650 Z" fill="#E8553A" stroke="#3B3B3B" stroke-width="2.5" stroke-linejoin="round"></path>
+</g>
+<path d="M 762 748 Q 868 712 874 560 L 876 470" fill="none" stroke="#E2552C" stroke-width="74" stroke-linecap="round" filter="url(#paper)"></path>
+<circle cx="878" cy="430" r="46" fill="#F5B3A3" filter="url(#paper)"></circle>
+<path d="M 852 412 q 10 -6 18 0 M 876 408 q 10 -6 18 0" fill="none" stroke="#D98E7E" stroke-width="4" stroke-linecap="round"></path>
+<rect x="410" y="784" width="150" height="34" rx="17" fill="#151515"></rect>
+<path d="M 426 793 L 438 801 L 426 809 Z" fill="#ffffff"></path>
+<text x="446" y="807" font-family="Noto Sans TC" font-weight="900" font-size="17" fill="#ffffff">AI 分身</text></g></svg>
