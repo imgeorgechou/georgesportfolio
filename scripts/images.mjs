@@ -63,7 +63,7 @@ const jobs = [
   [`${picked}/old-portfolio/zh-p4-03.png`, 'cathay-courses', 710, [0.062, 0.07, 0.875, 0.84]],
   [`${picked}/old-portfolio/zh-p4-04.png`, 'cathay-stage', 1000, [0.045, 0.05, 0.905, 0.855]],
 ]
-const svgs = { '04_空白便利貼_黃': 'note-yellow', '05_揉掉的紙團': 'paper-ball', '06_回收箱': 'bin', '22_學生群像': 'students', '07_平板AI分身': 'tablet', '10_布告欄': 'board', '11_耳機': 'headphones', '13_問卷': 'survey' }
+const svgs = { '04_空白便利貼_黃': 'note-yellow', '05_揉掉的紙團': 'paper-ball', '06_回收箱': 'bin', '07_平板AI分身': 'tablet', '11_耳機': 'headphones' }
 
 await mkdir(out, { recursive: true })
 await Promise.all(jobs.map(async ([src, name, width, crop]) => {

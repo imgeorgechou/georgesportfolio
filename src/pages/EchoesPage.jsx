@@ -70,7 +70,7 @@ export default function EchoesPage() {
             <ul className="ec-numbers">
               {c.results.items.map((r) => <li key={r.value}><strong>{r.value}</strong><span className="text-[18px] leading-8">{t(r.body)}</span></li>)}
             </ul>
-            <p className="mt-9 border-t-2 border-[#8f2a1f] pt-4 leading-7"><b>{t(ui.limits)}</b> {t(c.results.limits)}</p>
+            <p className="mt-9 border-t-2 border-[#8f2a1f] pt-4 leading-7"><b className="block">{t(ui.limits)}</b>{t(c.results.limits)}</p>
           </div>
         </div>
       </section>

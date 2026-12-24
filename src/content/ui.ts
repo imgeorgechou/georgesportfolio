@@ -34,7 +34,7 @@ export const ui = {
   notFound: { zh: '找不到這一頁', en: 'This page doesn’t exist' },
   notFoundBody: { zh: '網址可能改過了。作品都在首頁。', en: 'The address may have changed. All projects are on the home page.' },
   home: { zh: '回首頁', en: 'Go home' },
-  playIntro: { zh: '播放完整介紹（88 秒，有聲音）', en: 'Play the full intro (88 seconds, with sound)' },
+  playIntro: { zh: '播放完整介紹（88 秒，有聲音）', en: 'Play full intro (88 s, with sound)' },
 }
 
 export const pdf = { zh: '/George-Zhou-portfolio-zh.pdf', en: '/George-Zhou-portfolio-en.pdf' }

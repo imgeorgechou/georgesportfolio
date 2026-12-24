@@ -44,7 +44,7 @@ export default function CathayPage() {
       <section className="ca-result">
         <div className="wrap section">
           <h2 className="h2"><Lines>{t(c.results.title)}</Lines></h2>
-          <p className="mt-8 max-w-[44em] leading-8"><b>{t(ui.limits)}</b> {t(c.results.limits)}</p>
+          <p className="mt-8 max-w-[44em] leading-8"><b className="block">{t(ui.limits)}</b>{t(c.results.limits)}</p>
         </div>
       </section>
 
