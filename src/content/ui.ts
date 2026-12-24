@@ -23,6 +23,8 @@ export const ui = {
   seeProject: { zh: '看專案', en: 'See project' },
   limits: { zh: '還不能說的事', en: 'What we can’t claim' },
   next: { zh: '下一個專案', en: 'Next project' },
+  nextSide: { zh: '接著看', en: 'Keep going' },
+  sideNote: { zh: '紐約塞車費分析、客語影像辨識、社群經營和幾個網站', en: 'A congestion-toll study, a Hakka learning app, social media and a few websites' },
   sideTitle: { zh: '其他做過的東西', en: 'Other things I made' },
   sideAll: { zh: '看全部', en: 'See all' },
   download: { zh: '下載 PDF 作品集', en: 'Download PDF portfolio' },
@@ -36,3 +38,5 @@ export const ui = {
 }
 
 export const pdf = { zh: '/George-Zhou-portfolio-zh.pdf', en: '/George-Zhou-portfolio-en.pdf' }
+
+export const siteUrl = 'https://georgesportfolio.vercel.app'

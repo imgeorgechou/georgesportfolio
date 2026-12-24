@@ -48,14 +48,14 @@ export default function Home() {
   )
 }
 
-const HeadlineZh = () => (
+export const HeadlineZh = () => (
   <>
     <span className="nb">把<span className="pill">使用者的需求</span>，</span><br />
     <span className="nb">變成團隊<span className="pill pill--fill">做得出來</span></span><span className="nb">的產品。</span>
   </>
 )
 
-const HeadlineEn = () => (
+export const HeadlineEn = () => (
   <>
     I turn <span className="pill">what users need</span> into products teams <span className="pill pill--fill">can build</span>.
   </>

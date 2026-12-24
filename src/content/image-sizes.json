@@ -7,29 +7,17 @@
   1100,
   825
  ],
- "bias-paper-model": [
-  900,
-  675
- ],
  "bias-poster": [
   1100,
   1555
- ],
- "bias-scenario": [
-  1600,
-  1204
- ],
- "bias-site": [
-  1100,
-  825
  ],
  "bias-team": [
   1200,
   1312
  ],
  "cathay-courses": [
-  707,
-  380
+  672,
+  363
  ],
  "cathay-george": [
   1200,
@@ -44,8 +32,8 @@
   1000
  ],
  "cathay-stage": [
-  1000,
-  629
+  977,
+  616
  ],
  "echoes-ar-scan": [
   615,
@@ -54,10 +42,6 @@
  "echoes-boy": [
   410,
   410
- ],
- "echoes-logo": [
-  768,
-  262
  ],
  "echoes-phone": [
   576,
@@ -107,10 +91,6 @@
   615,
   346
  ],
- "feeleat-logo-white": [
-  900,
-  167
- ],
  "feeleat-team": [
   1100,
   1466
@@ -120,10 +100,6 @@
   1153
  ],
  "feeleat-ui-cabinet": [
-  608,
-  1153
- ],
- "feeleat-ui-detail": [
   608,
   1153
  ],

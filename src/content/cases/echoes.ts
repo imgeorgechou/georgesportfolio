@@ -29,7 +29,7 @@ export const echoes = {
       { title: { zh: '向文史組織提案', en: 'Pitched local history groups' }, body: { zh: '向「打貓街坊文化協會」和「重構大學路」USR 計畫提案，透過會議和實地走訪，把地方文史變成故事和關卡。', en: 'I pitched the Dovoha Cultural Association and CCU’s Reconstructing University Road project. Through meetings and site visits, we turned local history into a story and levels.' } },
       { title: { zh: '不做 App，做手機網頁', en: 'Chose the browser over an app' }, body: { zh: '遊客打開網頁就能玩，不用先安裝。系統也做成模板，讓文史組織之後能重複使用。', en: 'Visitors open a web page and start playing, with nothing to install. The system is also a template, so local groups can reuse it.' } },
       { title: { zh: '寫計畫，管進度', en: 'Wrote the grant, ran the schedule' }, body: { zh: '撰寫並通過國科會大專生研究計畫，負責 4 人團隊的分工、進度和時程，也是主要開發。', en: 'I wrote the proposal that won an NSTC undergraduate research grant, managed tasks and timing for a team of 4, and was the main developer.' } },
-      { title: { zh: '帶人試玩，再改', en: 'Played along, then fixed things' }, body: { zh: '在草草戲劇節和中正電傳所的課程帶人試玩，在旁邊觀察、蒐集回饋，再調整流程和故事節奏。', en: 'I guided players at the Grassstraw Festival and in a CCU graduate course, watched where they got stuck, and adjusted the flow and pacing.' } },
+      { title: { zh: '帶人試玩，再改', en: 'Played along, then fixed things' }, body: { zh: '在草草戲劇節和中正電傳所的課程帶人試玩，在旁邊觀察、蒐集回饋，再調整流程和故事節奏。', en: 'I guided players at the Grasstraw Festival and in a CCU graduate course, watched where they got stuck, and adjusted the flow and pacing.' } },
     ],
     credit: { zh: '4 人團隊。使用 Unity、C#、React、MindAR；AI 工具用了 ChatGPT、Suno、Midjourney、Leonardo AI。', en: 'Team of 4. Built with Unity, C#, React and MindAR. AI tools: ChatGPT, Suno, Midjourney and Leonardo AI.' },
   },
@@ -53,7 +53,7 @@ export const echoes = {
       { value: '50+', body: { zh: '人實際走到現場或在課堂上試玩', en: 'people tested it on the street or in class' } },
       { value: '86%', body: { zh: '表示玩完更認識民雄', en: 'said they knew Minxiong better afterwards' } },
     ],
-    also: { zh: '也通過國科會大專生研究計畫，並在 2025 草草戲劇節公開展出。', en: 'The project also won an NSTC undergraduate research grant and was shown at the 2025 Grassstraw Festival.' },
+    also: { zh: '也通過國科會大專生研究計畫，並在 2025 草草戲劇節公開展出。', en: 'The project also won an NSTC undergraduate research grant and was shown at the 2025 Grasstraw Festival.' },
     limits: { zh: '86% 是玩家自己的感受，測試人數也只有五十多人。', en: 'The 86% is what players told us about themselves, from a group of just over fifty.' },
   },
 }

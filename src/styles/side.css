@@ -1,0 +1,9 @@
+.pba { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; padding: 48px 52px; border-radius: 20px; background: #e4eef8; }
+.pba .h2 { font-size: clamp(24px, 2.5vw, 34px); }
+.side-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 64px 40px; margin-top: 72px; }
+.side img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 0; border-radius: 14px; border: 1px solid var(--line); }
+.side--hakka img { object-position: 50% 62%; }
+@media (max-width: 1023px) {
+  .pba { grid-template-columns: 1fr; gap: 30px; padding: 28px 20px; }
+  .side-list { grid-template-columns: 1fr; gap: 44px; margin-top: 48px; }
+}
