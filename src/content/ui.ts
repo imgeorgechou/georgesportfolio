@@ -6,6 +6,7 @@ export const ui = {
     en: 'Portfolio of George Zhou, Service Science master’s student at NTHU. Feeleat, Seeking the Echoes, Gufong Kiln, Bias Recycling Station and AI adoption at Cathay.',
   },
   skip: { zh: '跳到主要內容', en: 'Skip to content' },
+  homeLink: { zh: '周致祥 George Zhou，回首頁', en: 'George Zhou, home' },
   menu: { zh: '主選單', en: 'Main menu' },
   work: { zh: '作品', en: 'Work' },
   about: { zh: '關於我', en: 'About' },

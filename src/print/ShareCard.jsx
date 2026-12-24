@@ -1,3 +1,4 @@
+import Logo from '../components/Logo.jsx'
 import ProjectArt from '../components/ProjectArt.jsx'
 import { projects } from '../content/projects.ts'
 import { useLang } from '../i18n.jsx'
@@ -9,7 +10,7 @@ export default function ShareCard() {
   const { lang } = useLang()
   return (
     <div className="share home">
-      <p className="share-name">{lang === 'zh' ? '周致祥 George Zhou' : 'George Zhou'}</p>
+      <div className="share-name"><Logo /></div>
       <h1 className="share-title">{lang === 'zh' ? <HeadlineZh /> : <HeadlineEn />}</h1>
       <svg viewBox="0 0 1200 90" className="share-rope"><path d="M-10 10Q600 110 1210 10" fill="none" stroke="#e0242c" strokeWidth="6" /></svg>
       <div className="share-cards">

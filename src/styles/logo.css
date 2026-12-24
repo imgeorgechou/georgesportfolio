@@ -1,0 +1,27 @@
+/* 標誌原稿高 64，識別證 48×58，往左傾斜 6 度。全部照 --logo-h 等比縮放 */
+.logo { --u: calc(var(--logo-h, 38px) / 64); display: flex; height: calc(var(--u) * 64); }
+.logo img { display: block; max-width: none; }
+.logo-badge { position: relative; flex: none; width: calc(var(--u) * 48); height: calc(var(--u) * 58); margin: calc(var(--u) * 3) calc(var(--u) * 8); rotate: -6deg; }
+.logo-badge img { width: 100%; height: 100%; }
+.logo-name { width: auto; height: calc(var(--u) * 64); }
+
+.logo-link { flex: none; border-radius: 8px; }
+
+/* 翻面：曲線和首頁卡片相同，時間縮短到 0.4 秒 */
+.logo--flip .logo-badge { perspective: 220px; }
+.logo--flip .logo-badge img { position: absolute; inset: 0; backface-visibility: hidden; transition: transform 0.4s cubic-bezier(0.3, 0, 0.1, 1); }
+.logo-back { transform: rotateY(-180deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .logo-link:focus-visible .logo-front { transform: rotateY(180deg); }
+  .logo-link:focus-visible .logo-back { transform: rotateY(0); }
+}
+/* 只有真的有滑鼠時才看 hover，觸控裝置點一下就直接回首頁 */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .logo-link:hover .logo-front { transform: rotateY(180deg); }
+  .logo-link:hover .logo-back { transform: rotateY(0); }
+}
+
+/* 手機放不下名字，只留識別證 */
+@media (max-width: 639px) {
+  .logo--flip .logo-name { display: none; }
+}

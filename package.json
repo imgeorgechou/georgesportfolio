@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "fonts": "node scripts/fonts.mjs",
     "images": "node scripts/images.mjs",
+    "logo": "node scripts/logo.mjs",
     "exports": "node scripts/exports.mjs"
   },
   "dependencies": {

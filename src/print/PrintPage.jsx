@@ -1,3 +1,4 @@
+import Logo from '../components/Logo.jsx'
 import ProjectArt from '../components/ProjectArt.jsx'
 import PbaEstimate from '../components/PbaEstimate.jsx'
 import Lines from '../components/Lines.jsx'
@@ -26,7 +27,7 @@ export default function PrintPage() {
   return (
     <div className="print">
       <section className="sheet sheet-cover home">
-        <p className="text-[20px] font-bold">{lang === 'zh' ? '周致祥 George Zhou' : 'George Zhou'}</p>
+        <Logo />
         <h1>{lang === 'zh' ? <HeadlineZh /> : <HeadlineEn />}</h1>
         <p className="cover-intro">{t(profile.intro)}</p>
         <div className="cover-cards">{projects.map((p) => <a key={p.id} href={show(`/work/${p.slug}`)}><ProjectArt id={p.id} /><b>{t(p.name)}</b></a>)}</div>
