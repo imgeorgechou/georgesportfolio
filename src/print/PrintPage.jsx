@@ -48,7 +48,7 @@ export default function PrintPage() {
         <Pic name={profile.photo.name} alt={profile.photo.alt} eager />
         <div>
           <h2><Lines>{t(profile.aboutTitle)}</Lines></h2>
-          <dl>{experience.map((e) => <div key={e.what.en}><dt>{t(e.when)}</dt><dd><b>{t(e.what)}</b> {t(e.note)}<p>{t(e.detail)}</p></dd></div>)}</dl>
+          <dl>{experience.map((e) => <div key={e.what.en}><dt>{t(e.when)}</dt><Pic name={e.logo} alt="" eager /><dd><b>{t(e.what)}</b> {t(e.note)}<p>{t(e.detail)}</p></dd></div>)}</dl>
           <p className="about-also">{alsoAbout.map((a) => t(a.title)).join(lang === 'zh' ? '・' : ' / ')}</p>
           <p className="cover-links"><a href={`mailto:${contact.email}`}>{contact.email}</a><a href={contact.linkedin}>LinkedIn</a><a href={contact.github}>GitHub</a><a href={show('/')}>{show('/').replace('https://', '')}</a></p>
         </div>

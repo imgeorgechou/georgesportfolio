@@ -77,6 +77,14 @@ await Promise.all(jobs.map(async ([src, name, width, crop]) => {
   const info = await img.resize({ width, withoutEnlargement: true }).webp({ quality: 80 }).toFile(file)
   console.log(name, `${info.width}x${info.height}`, `${Math.round((await stat(file)).size / 1024)}KB`)
 }))
+// 學經歷的校徽：統一成網站的墨黑單色（清大校徽原本是紫色，紫色只留給 Feeleat）。
+// logo-cathay.webp 是從舊作品集 PDF 第 4 頁去背取出的，這裡不會重做。
+for (const [src, name] of [['v1-old:public/nthuLogo.png', 'logo-nthu'], ['v1-old:public/ccuLogo.png', 'logo-ccu']]) {
+  const { data, info } = await sharp(read(src)).flatten({ background: '#fff' }).resize(176, 176, { fit: 'contain', background: '#fff' }).greyscale().normalise().raw().toBuffer({ resolveWithObject: true })
+  const ink = Buffer.alloc(info.width * info.height * 4)
+  for (let i = 0; i < info.width * info.height; i++) ink.set([17, 18, 20, 255 - data[i * info.channels]], i * 4)
+  await sharp(ink, { raw: { width: info.width, height: info.height, channels: 4 } }).webp({ quality: 90 }).toFile(path.join(out, `${name}.webp`))
+}
 // 記下每張圖的尺寸，讓 <Pic> 先保留版位，載入時畫面不會跳
 const sizes = {}
 for (const f of (await readdir(out)).filter((f) => f.endsWith('.webp')).sort()) {

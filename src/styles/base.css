@@ -116,3 +116,12 @@ a.btn[download]:hover svg { transform: translateY(3px); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
 }
+
+/* 學經歷：桌機是「日期｜標誌｜內容」，手機把日期放在內容上方 */
+.exp-row { position: relative; padding: 16px 0 16px 62px; border-top: 1px solid #cfd6de; }
+.exp-logo { position: absolute; left: 0; top: 20px; width: 44px; height: 44px; object-fit: contain; }
+@media (min-width: 768px) {
+  .exp-row { display: grid; grid-template-columns: 130px 1fr; padding-left: 0; }
+  .exp-row dd { padding-left: 68px; }
+  .exp-logo { left: 130px; width: 48px; height: 48px; }
+}

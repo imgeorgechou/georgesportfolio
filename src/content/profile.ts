@@ -11,26 +11,30 @@ export const profile = {
   aboutTitle: { zh: '先看人怎麼用，|再決定做什麼', en: 'Watch people first, then decide what to build' },
 }
 
-export const experience: { when: T; what: T; note: T; detail: T }[] = [
+export const experience: { logo: string; when: T; what: T; note: T; detail: T }[] = [
   {
+    logo: 'logo-nthu',
     when: { zh: '2026–', en: '2026–' },
     what: { zh: '清華大學 服務科學研究所', en: 'National Tsing Hua University' },
     note: { zh: '碩士生', en: 'Master’s student, Institute of Service Science' },
     detail: { zh: 'Feeleat、古峰窯、偏見回收站和紐約塞車費分析，都是這學期的專題。', en: 'Feeleat, Gufong Kiln, Bias Recycling Station and the congestion-toll study are all from this semester.' },
   },
   {
+    logo: 'logo-cathay',
     when: { zh: '2026/02–06', en: 'Feb–Jun 2026' },
     what: { zh: '國泰金控', en: 'Cathay Financial Holdings' },
     note: { zh: 'AI 賦能 PM 實習生', en: 'AI Enablement PM Intern' },
     detail: { zh: '管理 700+ 個 Copilot 授權、每月主持 Office Hour，協助 ChatGPT 上線。', en: 'Managed 700+ Copilot licenses, hosted monthly Office Hours and helped launch ChatGPT.' },
   },
   {
+    logo: 'logo-cathay',
     when: { zh: '2025 夏', en: 'Summer 2025' },
     what: { zh: '國泰世華銀行', en: 'Cathay United Bank' },
     note: { zh: 'IT 實習生', en: 'IT Intern' },
     detail: { zh: '外幣交易系統的需求訪談、介面開發，以及 SQL／COBOL 維運支援。', en: 'Gathered requirements for the FX trading system, and supported interface work and SQL/COBOL maintenance.' },
   },
   {
+    logo: 'logo-ccu',
     when: { zh: '大學', en: 'Undergraduate' },
     what: { zh: '中正大學 資訊管理學系', en: 'National Chung Cheng University' },
     note: { zh: 'GPA 4.11 / 4.3，提早畢業', en: 'Information Management, GPA 4.11 / 4.3, graduated early' },
